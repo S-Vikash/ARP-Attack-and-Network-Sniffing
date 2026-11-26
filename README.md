@@ -24,34 +24,32 @@ ARP spoofing: A hacker sends fake ARP packets that link an attacker's MAC addres
 Boot kali and Windows7 virtual machines.
 In windows 7 give the command arp -a
 ## OUTPUT:
-
+![alt text](img/wdw.png)
 
 From kali linux issue the command :
 sudo arpspoof -i eth0 -t <target system> <gateway>
 ## OUTPUT:
+![alt text](img/ptspoof.png)
+![alt text](img/after.png)
 
 
  dsniff:
 
-
-
-
-
-
 In Metasploit open the ftp console as below. Also you can try other ftp websites ftp.vim.org
 ## OUTPUT:
-
+![alt text](img/image.png)
 
 
 
 In Kali issue the following commands:
 sudo dsnifff
 ## OUTPUT:
-
+![alt text](<img/image copy.png>)
 
 
 Invoke the wireshark and examine the various menus  and controls of the tool:
-
+## OUTPUT:
+![alt text](img/last.png)
 
 ## RESULT:
 The kali linux tools for ARP Attack and Network Sniffing were identified successfully
